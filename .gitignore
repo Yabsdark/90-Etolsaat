@@ -1,0 +1,23 @@
+# Secretos y credenciales
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Salida de PyInstaller
+build/
+dist/
+*.spec
+
+# Excel generados
+salidas/
+~$*.xlsx
+~$*.xlsm
